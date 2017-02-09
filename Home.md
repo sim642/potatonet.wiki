@@ -1,14 +1,3 @@
 # potatonet Wiki
 
-## Technology stack
-Back-end: 
-* Hibernate
-* HSQLDB
-* Spring
-* Spring Boot
-* Tomcat
-* Thymeleaf
-
-Front-end:
-* Bootstrap
-* JS WebSocket
+[Project plan](https://github.com/sim642/potatonet/wiki/Project-plan)
