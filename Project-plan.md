@@ -45,7 +45,7 @@ Initial idea is to implement as much as possible in the first two phases.
 - [ ] 2.4 AJAX kasutamine (3)
 - [ ] 2.7 XML-põhiste keelte kooskasutus (Thymeleaf) (3)
 - [ ] 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3) 
-- [ ] 2.10 Prototüüp (tähtajaline, 1. etapp) (3) 
+- [x] 2.10 Prototüüp (tähtajaline, 1. etapp) (3) 
 - [ ] 3.1 Autentimine (ID-kaart) (6)
 - [ ] 3.5 Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp) (6)
 - [x] 3.6 Projektiplaan (tähtajaline, 1. etapp) (6)
