@@ -48,7 +48,7 @@ Initial idea is to implement as much as possible in the first two phases.
 - [ ] 2.10 Prototüüp (tähtajaline, 1. etapp) (3) 
 - [ ] 3.1 Autentimine (ID-kaart) (6)
 - [ ] 3.5 Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp) (6)
-- [ ] 3.6 Projektiplaan (tähtajaline, 1. etapp) (6)
+- [x] 3.6 Projektiplaan (tähtajaline, 1. etapp) (6)
 
 ### Phase 2
 - [ ] 1.5 Leheosade hilisem laadimine (1)
