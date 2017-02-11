@@ -12,6 +12,7 @@ Front-end will be provided by JavaScript, CSS and (X)HTML.
 
 ### Front-end:
 * Bootstrap
+* jQuery
 * JS WebSocket
 
 ## Team description
