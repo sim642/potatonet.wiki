@@ -54,7 +54,6 @@ Initial idea is to implement as much as possible in the first two phases.
 - [ ] 1.5 Leheosade hilisem laadimine (1)
 - [ ] 1.6 interaktiivne ehk rakendusesisene abiinfo (tooltip?) (1)
 - [ ] 1.7 AJAX viited (bookmarks) (1)
-- [ ] 1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1)
 - [ ] 2.5 Veebilehel sisu esitamine kaardil (3)
 - [ ] 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3)
 
