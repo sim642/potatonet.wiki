@@ -39,6 +39,7 @@ Initial idea is to implement as much as possible in the first two phases.
 - [ ] 1.3 Agregeeritud andmete esitamine (1)
 - [ ] 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1) 
 - [ ] 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (1)
+- [x] 1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1)
 - [x] 1.10 Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp) (1)
 - [ ] 2.1 Andmete surumine (st. data push) (3)
 - [ ] 2.3 Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (3)
