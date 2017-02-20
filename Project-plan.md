@@ -18,6 +18,7 @@ Front-end will be provided by JavaScript, CSS and (X)HTML.
 ## Team description
 Team consists of three members: Tiit Oja, Veiko Kääp and Simmo Saan.
 Team leader is Veiko Kääp.
+Team communicates via Slack.
 
 There will be no specialization in our team. Every single team member is competent enough to implement all kinds of features. 
 
@@ -34,7 +35,7 @@ Initial idea is to implement as much as possible in the first two phases.
 
 ## Initial planned project timeline
 ### Phase 1
-- [ ] 1.1 Andmete salvestamine andmebaasi (1)
+- [x] 1.1 Andmete salvestamine andmebaasi (1)
 - [ ] 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1)
 - [ ] 1.3 Agregeeritud andmete esitamine (1)
 - [ ] 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1) 
@@ -45,7 +46,7 @@ Initial idea is to implement as much as possible in the first two phases.
 - [ ] 2.3 Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (3)
 - [ ] 2.4 AJAX kasutamine (3)
 - [ ] 2.7 XML-põhiste keelte kooskasutus (Thymeleaf) (3)
-- [ ] 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3) 
+- [x] 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3) 
 - [x] 2.10 Prototüüp (tähtajaline, 1. etapp) (3) 
 - [ ] 3.1 Autentimine (ID-kaart) (6)
 - [ ] 3.5 Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp) (6)
