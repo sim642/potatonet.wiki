@@ -2,7 +2,7 @@
 
 [Project plan](https://github.com/sim642/potatonet/wiki/Project-plan)
 
-## Implemented techniques
+## Implemented features
 
 ### Phase 1
  * 1.1 Andmete salvestamine andmebaasi (1)
