@@ -6,7 +6,7 @@
 
 ### Phase 1
  * 1.1 Andmete salvestamine andmebaasi (1)
-    * HSQLDB in embedded by Spring Boot.
+    * HSQLDB is embedded by Spring Boot.
     * Model objects (in `src/main/java/ee/potatonet/data/`) are described using Hibernate.
     * Repositories (in `src/main/java/ee/potatonet/data/repos`) are resposible for generating the necessary queries.
  * 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1)
