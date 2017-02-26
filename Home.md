@@ -6,36 +6,44 @@
 
 ### Phase 1
  * 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1)
-    * See `ee.potatonet.data.repos.PostRepository` `@Query` annotated SQL query.
+    * See [`ee.potatonet.data.repos.PostRepository` `@Query` annotated SQL query](https://github.com/sim642/potatonet/blob/phase-1/src/main/java/ee/potatonet/data/repos/PostRepository.java#L14-L18).
  * 1.3 Agregeeritud andmete esitamine (1)
-    * See `ee.potatonet.data.repos.UserRepository` `@Query` annotated SQL query.
+    * See [`ee.potatonet.data.repos.UserRepository` `@Query` annotated SQL query](https://github.com/sim642/potatonet/blob/phase-1/src/main/java/ee/potatonet/data/repos/UserRepository.java#L14-L18).
  * 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1)
     * Upon posting, the post will be prepended to the feed using JavaScript.
-    * See `src/main/resources/static/js/feed.js`
+    * Beware of a bug: [Posting does not update feed when feed is initially empty](https://github.com/sim642/potatonet/issues/41).
  * 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (1)
-    * Functionality was achieved by extending Spring's default redirect strategy. 
-    * See `DomainRedirectStrategy` class.
+    * Functionality was achieved by relying on Spring's request cache.
+    * ID-card required modifications to Spring's default redirect strategy: [`DomainRedirectStrategy`](https://github.com/sim642/potatonet/blob/master/src/main/java/ee/potatonet/DomainRedirectStrategy.java).
  * 1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1)
     * CDN failover functionality is provided by [FallbackJS](https://github.com/dolox/fallback) library.
-    * JS code for fallback can be observed by inspecting the `fallback` prefixed JS files in the `src/main/resources/static/js/` directory.
+    * JS code for fallback exists in [`fallback-master.js`](https://github.com/sim642/potatonet/blob/phase-1/src/main/resources/static/js/fallback-master.js) and [`fallback-websocket.js`](https://github.com/sim642/potatonet/blob/phase-1/src/main/resources/static/js/fallback-websocket.js).
     * Every view template has the CDN fallback functionality attached via master template.
  * 1.10 Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp) (1)
     * See [this repository](https://github.com/sim642/potatonet/).
  * 2.1 Andmete surumine (st. data push) (3)
     * Websocket is used to update posts in the main feed.
-    * Posts done by friends causes the feed to be updated automatically. 
+    * For better browser compatibility [SockJS](https://github.com/sockjs/sockjs-client) and Spring integration [STOMP](http://jmesnil.net/stomp-websocket/doc/) are used.
+    * Posting causes own and friends' feeds to automatically be updated. In addition, anyone looking at your profile also sees the post immediately. 
  * 2.4 AJAX kasutamine (3)
-    * AJAX is used to display the post in user's own feed after submitting the post.
+    * New post creation is performed using AJAX.
+    * The request body is the usual HTTP POST request body. This is preferred to XML or JSON for multiple reasons:
+       * jQuery provides a straightforward way to serialize a `<form>` element using [`.serialize()`](https://api.jquery.com/serialize/),
+       * Server-side logic does not need to be changed to parse a different data format than the initial form data.
+    * The response body is empty, because there's nothing to be delivered back.
  * 2.7 XML-põhiste keelte kooskasutus (3)
-    * This requirement fulfilled by the usage of Thymeleaf templating engine. 
-    * See `src/main/resources/templates`.
+    * This requirement fulfilled by the usage of [Thymeleaf templating engine](http://www.thymeleaf.org/).
+    * See [`templates` directory](https://github.com/sim642/potatonet/tree/phase-1/src/main/resources/templates).
  * 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3)
-    * All of the application's content is accessible only by registered users.
+    * All of the application's content (besides initial login page) is accessible only by logged in users.
  * 2.10 Prototüüp (tähtajaline, 1. etapp) (3)
-    * See initial prototype in the `prototype/` directory located in the project's root directory.
+    * See initial prototype in the [`prototype`](https://github.com/sim642/potatonet/tree/phase-1/prototype).
+    * Static web pages were created to show rough visual layout using Bootstrap.
+    * The prototype pages were later transformed into page templates to be used with actual data.
  * 3.1 Autentimine (ID-kaart) (6)
-    * See `ee.potatonet.X509AuthenticationServer` class for implementation details.
+    * See [`ee.potatonet.X509AuthenticationServer` class](https://github.com/sim642/potatonet/blob/phase-1/src/main/java/ee/potatonet/X509AuthenticationServer.java#L86-L89) for Spring configuration.
+    * See [`ee.potatonet.eid` package](https://github.com/sim642/potatonet/tree/phase-1/src/main/java/ee/potatonet/eid) for ID-card handling classes.
  * 3.5 Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp) (6)
-    * See [potatonet.ee](potatonet.ee).
+    * See [potatonet.ee](https://potatonet.ee/).
  * 3.6 Projektiplaan (tähtajaline, 1. etapp) (6)
     * See [project plan](https://github.com/sim642/potatonet/wiki/Project-plan).
