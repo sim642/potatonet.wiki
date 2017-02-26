@@ -2,18 +2,16 @@
 
 [Project plan](https://github.com/sim642/potatonet/wiki/Project-plan)
 
-## Implemented features
+## Implemented techniques
 
 ### Phase 1
- * 1.1 Andmete salvestamine andmebaasi (1)
-    * HSQLDB is embedded by Spring Boot.
-    * Model objects (in `src/main/java/ee/potatonet/data/`) are described using Hibernate.
-    * Repositories (in `src/main/java/ee/potatonet/data/repos`) are resposible for generating the necessary queries.
  * 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1)
     * See `ee.potatonet.data.repos.PostRepository` `@Query` annotated SQL query.
  * 1.3 Agregeeritud andmete esitamine (1)
-    * Aggregation also provided by Spring repositories.
- * 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1) 
+    * See `ee.potatonet.data.repos.UserRepository` `@Query` annotated SQL query.
+ * 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1)
+    * Upon posting, the post will be prepended to the feed using JavaScript.
+    * See `src/main/resources/static/js/feed.js`
  * 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (1)
     * Functionality was achieved by extending Spring's default redirect strategy. 
     * See `DomainRedirectStrategy` class.
@@ -41,4 +39,3 @@
     * See [potatonet.ee](potatonet.ee).
  * 3.6 Projektiplaan (tähtajaline, 1. etapp) (6)
     * See [project plan](https://github.com/sim642/potatonet/wiki/Project-plan).
- 
