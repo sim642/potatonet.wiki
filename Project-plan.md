@@ -39,7 +39,7 @@ All tasks for a specific release are divided in the issue tracker:
 https://github.com/sim642/potatonet/issues
 
 ### Phase 1
-- [x] 1.1 Andmete salvestamine andmebaasi (1)
+- [ ] 1.1 Andmete salvestamine andmebaasi (1)
 - [x] 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1)
 - [x] 1.3 Agregeeritud andmete esitamine (1)
 - [x] 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1) 
