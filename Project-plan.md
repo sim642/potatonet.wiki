@@ -57,15 +57,15 @@ https://github.com/sim642/potatonet/issues
 
 ### Phase 2
 - [ ] 1.5 Leheosade hilisem laadimine (1)
-- [ ] 1.6 interaktiivne ehk rakendusesisene abiinfo (tooltip?) (1)
-- [ ] 1.7 AJAX viited (bookmarks) (1)
-- [ ] 2.3 Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (3)
+- [x] 1.6 interaktiivne ehk rakendusesisene abiinfo (tooltip?) (1)
+- [x] 1.7 AJAX viited (bookmarks) (1)
+- [x] 2.3 Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (3)
 - [ ] 2.5 Veebilehel sisu esitamine kaardil (3)
-- [ ] 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3)
+- [X] 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3)
 
 ### Phase 3-7
 - [ ] 2.2 Pangalingi kasutamine (3)
-- [ ] 2.8 Mitmekeelne kasutajaliides (3)
+- [x] 2.8 Mitmekeelne kasutajaliides (3)
 - [ ] 3.2 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp) (6) 
 - [ ] 3.3 Automaattestid (tähtajaline, 6. etapp) (6)  
 - [ ] 3.4 Jõudlustestid (tähtajaline, 6. etapp) (6)
