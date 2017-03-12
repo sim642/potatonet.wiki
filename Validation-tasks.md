@@ -3,6 +3,8 @@ Verified (X)HTML validity for every single navigable page using the [browser plu
 
 ### CSS kehtivus
 
+http://getbootstrap.com/getting-started/#support-validators
+
 ### Kujundus, sisu ja loogika on eraldatud
 
 ### WCAG 2.0 standard
