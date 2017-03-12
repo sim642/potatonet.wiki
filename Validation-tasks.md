@@ -49,6 +49,7 @@ Production environment password/certificate elements are not publicly available.
 
 External properties file which contains the secret elements is only available in the production server which is attached to the application upon startup using [Spring](http://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html#boot-features-external-config-application-property-files).
 #### SQL päringud on parametriseeritud
+Query parametrization is also handled by [Spring Repositories](http://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/stereotype/Repository.html). 
 #### XSS tõrje
 Thymeleaf in conjunction with Spring escapes the user input in order to prevent XSS.
 
@@ -58,7 +59,10 @@ This can be verified by simply putting the following into a feed post and checki
 ```
     
 #### Rakendus ei teosta INSERT ega UPDATE päringuid (protseduuride kasutamine andmete muutmiseks)
+No INSERT or UPDATE queries are done in the project. 
+This functionality is achieved by the usage of [Spring Repositories](http://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/stereotype/Repository.html). 
 #### Rakendus ei teosta SELECT päringuid mittekonstantsetel tabelitel (vaadete kasutamine andmete pärimiseks) 
+
 #### POST, GET, PUT, HEAD jt. käskude korrektne kasutamine
 #### URI-de korrektne kasutamine
 HTTP method usage is restricted by Spring's annotations(GetMapping, PostMapping, PutMapping, DeleteMapping).
