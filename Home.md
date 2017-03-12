@@ -2,6 +2,10 @@
 
 [Project plan](https://github.com/sim642/potatonet/wiki/Project-plan)
 
+[Phase 1](https://github.com/sim642/potatonet/wiki#phase-1)
+
+[Phase 2](https://github.com/sim642/potatonet/wiki#phase-2)
+
 ## Implemented techniques
 
 ### Phase 1
@@ -47,3 +51,26 @@
     * See [potatonet.ee](https://potatonet.ee/).
  * 3.6 Projektiplaan (tähtajaline, 1. etapp) (6)
     * See [project plan](https://github.com/sim642/potatonet/wiki/Project-plan).
+    
+### Phase 2
+ * 1.5 Leheosade hilisem laadimine
+    * Infinite-scroll functionality has been implemented in the `infinite-scroll` branch.
+    * See issue #17.
+ * 1.6 Interaktiivne ehk rakendusesisene abiinfo
+    * Password requirements will be presented to the user when changing the password in the Settings view.
+    * Upon making the password input active, popover will be present with the requirements.
+    * See js/settings.js (add link here pointing to settings.js in release tagged commit)
+ * 1.7 AJAX viited (bookmarks)
+    * Post location modal can be bookmarked and navigated to/from using the back/forward buttons.
+ * 2.3 Autentimine (Google)
+    * See ee.potatonet.oauth.google package for implementation details.
+ * 2.5 Veebilehel sisu esitamine kaardil
+    * Statistics page will show all the post locations aggregated by Google's Marker Clustering.
+    * Clicking on the post time in Feed or Profile view will open up a modal showing the location of the post(if location was available)
+ * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+    * Browser's local storage is used to store the posts which fail to send.
+    * Stored posts will be sent automatically when the internet connection has been restored.
+ * 2.8 Mitmekeelne kasutajaliides
+    * Translations' resource bundle can be found in the src/main/resources/i18n(add link) directory. 
+    * Locale information is stored in a cookie(link to cookielocaleresolver)
+    * 
