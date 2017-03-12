@@ -23,16 +23,16 @@ It's sole function is to make the data put to the view available for the static 
 - Desktop
     - [x] Chrome 56.0
     - [x] IE 11.0
-    - [ ] Chrome 55.0
-    - [ ] Firefox 51
+    - [x] Chrome 55.0
+    - [x] Firefox 51
     - [ ] Chrome 45.0
     - [x] Edge 14
     - [x] Firefox 52 
 - Mobile
     - [ ] Chrome 52.0
     - [ ] Safari 10.0
-    - [ ] Chrome 56.0
-    - [ ] Android Browser 4.0
+    - [x] Chrome 56.0
+    - [x] Android Browser 4.0
     - [ ] Safari 602
     - [ ] Chrome 44.0
     - [x] Firefox 51
