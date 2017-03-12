@@ -70,6 +70,7 @@ All other request methods will result in a 405 Method Not Allowed HTTP error.
 Application does follow the RESTful principals. 
 See `restful` branch for development and ee.potatonet.controller package for HTTP endpoint mappings.
 #### Põhifunktsionaalsus töötab ka Javascriptita <sub><sup><sub><sup><sub><sup><sub><sup><sub><sup><sub><sup><sub><sup><sub><sup>wtf, No Javascript in 2017?</sup></sub></sup></sub></sup></sub></sup></sub></sup></sub></sup></sub></sup></sub></sup></sub>
+Most of the functionality can be used without JavaScript.
 
 #### Suhtühikute kasutamine absoluutsete asemel
 #### Aknalaiusega arvestav CSS (veebilehe sisu ümber paigutamine veebilehitseja akna laiust arvestdes) 
