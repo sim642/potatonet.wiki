@@ -13,6 +13,8 @@ http://getbootstrap.com/getting-started/#support-validators
 ### Kujundus, sisu ja loogika on eraldatud
 All CSS style elements are in separate files(see /src/main/resources/static/css/). No inline CSS is present in HTML templates.
 
+Inlined JavaScript is used in user, post, settings, feed and statistics templates.
+It's sole function is to make the data put to the view available for the static JS script.  
 
 ### WCAG 2.0 standard
 
