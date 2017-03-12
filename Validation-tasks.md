@@ -11,6 +11,8 @@ Additional information:
 http://getbootstrap.com/getting-started/#support-validators
 
 ### Kujundus, sisu ja loogika on eraldatud
+All CSS style elements are in separate files(see /src/main/resources/static/css/). No inline CSS is present in HTML templates.
+
 
 ### WCAG 2.0 standard
 
