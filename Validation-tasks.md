@@ -1,5 +1,5 @@
 ### (X)HTML kehtivus
-Verified (X)HTML validity using the browser [plugin for Firefox](https://addons.mozilla.org/nn-no/firefox/addon/html-validator/).
+Verified (X)HTML validity for every single navigable page using the [browser plugin for Firefox](https://addons.mozilla.org/nn-no/firefox/addon/html-validator/).
 
 ### CSS kehtivus
 
