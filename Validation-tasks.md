@@ -1,0 +1,31 @@
+
+- [ ] HTML (2)
+- [ ] CSS (2)
+- [ ] Separation (2)
+- [ ] WCAG (1)
+- [ ] Browser support (1)
+    - Desktop
+        - [ ] Chrome 56.0
+        - [ ] IE 11.0
+        - [ ] Chrome 55.0
+        - [ ] Firefox 51
+        - [ ] Chrome 45.0
+        - [ ] Edge 14
+        - [x] Firefox 52 
+    - Mobile
+        - [ ] Chrome 52.0
+        - [ ] Safari 9.0
+        - [ ] Android Browser 4.0
+        - [ ] Safari 601
+        - [ ] Chrome
+        - [x] Firefox 51
+- [ ] Window size support 
+    - [x] 1366x768
+    - [x] 1024x768
+    - [x] 1280x800
+    - [x] 768x1024
+    - [x] 1280x1024
+    - [x] 1920x1080
+    - [x] 1440x900
+    - [ ] 320x480 
+- [ ] Good practices (3)
