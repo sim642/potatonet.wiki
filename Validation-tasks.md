@@ -3,6 +3,11 @@ Verified (X)HTML validity for every single navigable page using the [browser plu
 
 ### CSS kehtivus
 
+Bootstrap developers have explicitly stated that they use some non-standardized [browser hacks](http://browserhacks.com/) to guarantee better support for a wider range of browsers.
+
+We feel that it is not necessary to disable these compatibility hacks in order to compensate for CSS validation which in reality does not give us better browser support.
+ 
+Additional information:
 http://getbootstrap.com/getting-started/#support-validators
 
 ### Kujundus, sisu ja loogika on eraldatud
