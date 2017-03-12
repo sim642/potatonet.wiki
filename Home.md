@@ -54,8 +54,9 @@
     
 ### Phase 2
  * 1.5 Leheosade hilisem laadimine
-    * Infinite-scroll functionality has been implemented in the `infinite-scroll` branch.
-    * See issue #17.
+    * Feed will load 50 posts at the time(refer to FEED_COUNT constant).
+    * Scrolling to the bottom of the page will trigger loading additional 50 posts.
+    * See `infinite-scroll` branch and issue #17.
  * 1.6 Interaktiivne ehk rakendusesisene abiinfo
     * Password requirements will be presented to the user when changing the password in the Settings view.
     * Upon making the password input active, popover will be present with the requirements.
@@ -63,15 +64,15 @@
  * 1.7 AJAX viited (bookmarks)
     * Post location modal can be bookmarked and navigated to/from using the back/forward buttons.
  * 2.3 Autentimine (Google)
-    * Google account must be connected in the settings view.
+    * Google account must be connected in the Settings view.
     * Afterwards, Google account can be used to log in.
     * See ee.potatonet.oauth.google package for implementation details.
  * 2.5 Veebilehel sisu esitamine kaardil
     * Statistics page will show all the post locations aggregated by Google's Marker Clustering.
     * Clicking on the post time in Feed or Profile view will open up a modal showing the location of the post(if location was available)
  * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
-    * Browser's local storage is used to store the posts which fail to send.
-    * Stored posts will be sent automatically when the internet connection has been restored.
+    * Browser's local storage is used to store the posts which fail to send(i.e. lost internet connection).
+    * Stored posts will be sent in correct order when the internet connection has been restored.
  * 2.8 Mitmekeelne kasutajaliides
     * Translations' resource bundle can be found in the src/main/resources/i18n(add link) directory. 
     * Locale information is stored in a cookie(link to cookielocaleresolver)
