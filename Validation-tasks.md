@@ -38,16 +38,28 @@ http://getbootstrap.com/getting-started/#support-validators
    - [ ] 320x480
    
 ### Heade praktikate järgimine
-   - [ ] Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
-   - [ ] Paroole ei tohi olla koodihoidlas
-   - [ ] SQL päringud on parametriseeritud
-   - [ ] XSS tõrje
-   - [ ] Rakendus ei teosta INSERT ega UPDATE päringuid (protseduuride kasutamine andmete muutmiseks)
-   - [ ] Rakendus ei teosta SELECT päringuid mittekonstantsetel tabelitel (vaadete kasutamine andmete pärimiseks) 
-   - [ ] POST, GET, PUT, HEAD jt. käskude korrektne kasutamine
-   - [ ] URI-de korrektne kasutamine
-   - [ ] Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita (käitumine võib erineda javascripti toe korral käitumisest)
-        Wtf no javascript in 2017?
-   - [ ] Suhtühikute kasutamine absoluutsete asemel
-   - [ ] Aknalaiusega arvestav CSS (veebilehe sisu ümber paigutamine veebilehitseja akna laiust arvestdes) 
-   - [ ] Koodi dokumenteerimine 
+#### Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
+#### Paroole ei tohi olla koodihoidlas
+Production environment password/certificate elements are not publicly available.
+
+External properties file which contains the secret elements is only available in the production server which is attached to the application upon startup using [Spring](http://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html#boot-features-external-config-application-property-files).
+#### SQL päringud on parametriseeritud
+#### XSS tõrje
+Thymeleaf in conjunction with Spring escapes the user input in order to prevent XSS.
+
+This can be verified by simply putting the following into a feed post and checking the source of the page after posting.
+```
+<script>alert("No XSS?");</script>
+```
+    
+#### Rakendus ei teosta INSERT ega UPDATE päringuid (protseduuride kasutamine andmete muutmiseks)
+#### Rakendus ei teosta SELECT päringuid mittekonstantsetel tabelitel (vaadete kasutamine andmete pärimiseks) 
+#### POST, GET, PUT, HEAD jt. käskude korrektne kasutamine
+#### URI-de korrektne kasutamine
+HTTP method usage is restricted by Spring's annotations(GetMapping, PostMapping, PutMapping, DeleteMapping).
+Application does follow the RESTful principals.
+#### Põhifunktsionaalsus töötab ka Javascriptita <sub><sup><sub><sup><sub><sup><sub><sup><sub><sup><sub><sup><sub><sup><sub><sup>wtf, No Javascript in 2017?</sup></sub></sup></sub></sup></sub></sup></sub></sup></sub></sup></sub></sup></sub></sup></sub>
+
+#### Suhtühikute kasutamine absoluutsete asemel
+#### Aknalaiusega arvestav CSS (veebilehe sisu ümber paigutamine veebilehitseja akna laiust arvestdes) 
+#### Koodi dokumenteerimine 

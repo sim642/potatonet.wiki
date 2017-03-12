@@ -75,3 +75,5 @@
  * 2.8 Mitmekeelne kasutajaliides
     * Translations' resource bundle can be found in the src/main/resources/i18n(add link) directory. 
     * Locale information is stored in a cookie(link to cookielocaleresolver)
+ * Jooksvad nõuded
+    * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
