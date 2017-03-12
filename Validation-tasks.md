@@ -28,10 +28,11 @@ All CSS style elements are in separate files(see /src/main/resources/static/css/
     - [x] Firefox 52 
 - Mobile
     - [ ] Chrome 52.0
-    - [ ] Safari 9.0
+    - [ ] Safari 10.0
+    - [ ] Chrome 56.0
     - [ ] Android Browser 4.0
-    - [ ] Safari 601
-    - [ ] Chrome
+    - [ ] Safari 602
+    - [ ] Chrome 44.0
     - [x] Firefox 51
         
 ### Aknasuuruste tugi 
