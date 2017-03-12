@@ -63,6 +63,8 @@
  * 1.7 AJAX viited (bookmarks)
     * Post location modal can be bookmarked and navigated to/from using the back/forward buttons.
  * 2.3 Autentimine (Google)
+    * Google account must be connected in the settings view.
+    * Afterwards, Google account can be used to log in.
     * See ee.potatonet.oauth.google package for implementation details.
  * 2.5 Veebilehel sisu esitamine kaardil
     * Statistics page will show all the post locations aggregated by Google's Marker Clustering.
@@ -73,4 +75,3 @@
  * 2.8 Mitmekeelne kasutajaliides
     * Translations' resource bundle can be found in the src/main/resources/i18n(add link) directory. 
     * Locale information is stored in a cookie(link to cookielocaleresolver)
-    * 
