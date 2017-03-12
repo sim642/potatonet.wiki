@@ -64,9 +64,11 @@ This functionality is achieved by the usage of [Spring Repositories](http://docs
 #### Rakendus ei teosta SELECT päringuid mittekonstantsetel tabelitel (vaadete kasutamine andmete pärimiseks) 
 
 #### POST, GET, PUT, HEAD jt. käskude korrektne kasutamine
-#### URI-de korrektne kasutamine
 HTTP method usage is restricted by Spring's annotations(GetMapping, PostMapping, PutMapping, DeleteMapping).
-Application does follow the RESTful principals.
+All other request methods will result in a 405 Method Not Allowed HTTP error.
+#### URI-de korrektne kasutamine
+Application does follow the RESTful principals. 
+See `restful` branch for development and ee.potatonet.controller package for HTTP endpoint mappings.
 #### Põhifunktsionaalsus töötab ka Javascriptita <sub><sup><sub><sup><sub><sup><sub><sup><sub><sup><sub><sup><sub><sup><sub><sup>wtf, No Javascript in 2017?</sup></sub></sup></sub></sup></sub></sup></sub></sup></sub></sup></sub></sup></sub></sup></sub>
 
 #### Suhtühikute kasutamine absoluutsete asemel
