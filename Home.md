@@ -54,19 +54,19 @@
     
 ### Phase 2
  * 1.5 Leheosade hilisem laadimine
-    * Feed will load 50 posts at the time(refer to FEED_COUNT constant).
+    * Feed will load [50](https://github.com/sim642/potatonet/blob/master/src/main/java/ee/potatonet/data/PostService.java#L20) posts at the time.
     * Scrolling to the bottom of the page will trigger loading additional 50 posts.
-    * See `infinite-scroll` branch and issue #17.
+    * See [`infinite-scroll`](https://github.com/sim642/potatonet/tree/infinite-scroll) branch.
  * 1.6 Interaktiivne ehk rakendusesisene abiinfo
     * Password requirements will be presented to the user when changing the password in the Settings view.
     * Upon making the password input active, popover will be present with the requirements.
-    * See js/settings.js (add link here pointing to settings.js in release tagged commit)
+    * See [js/settings.js](https://github.com/sim642/potatonet/blob/master/src/main/resources/static/js/settings.js). 
  * 1.7 AJAX viited (bookmarks)
     * Post location modal can be bookmarked and navigated to/from using the back/forward buttons.
  * 2.3 Autentimine (Google)
     * Google account must be connected in the Settings view.
     * Afterwards, Google account can be used to log in.
-    * See ee.potatonet.oauth.google package for implementation details.
+    * See [ee.potatonet.oauth.google](https://github.com/sim642/potatonet/tree/master/src/main/java/ee/potatonet/oauth/google) package for implementation details.
  * 2.5 Veebilehel sisu esitamine kaardil
     * Statistics page will show all the post locations aggregated by Google's Marker Clustering.
     * Clicking on the post time in Feed or Profile view will open up a modal showing the location of the post(if location was available)
@@ -74,7 +74,7 @@
     * Browser's local storage is used to store the posts which fail to send(i.e. lost internet connection).
     * Stored posts will be sent in correct order when the internet connection has been restored.
  * 2.8 Mitmekeelne kasutajaliides
-    * Translations' resource bundle can be found in the src/main/resources/i18n(add link) directory. 
-    * Locale information is stored in a cookie(link to cookielocaleresolver)
+    * Translations' resource bundle can be found in the [src/main/resources/i18n](https://github.com/sim642/potatonet/tree/master/src/main/resources/i18n) directory. 
+    * Locale information is stored in a [cookie](https://github.com/sim642/potatonet/blob/master/src/main/java/ee/potatonet/PotatonetApplication.java#L106).
  * Jooksvad nõuded
     * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
