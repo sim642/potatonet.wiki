@@ -19,12 +19,12 @@ All CSS style elements are in separate files(see /src/main/resources/static/css/
 ### Brauseri tugi
 
 - Desktop
-    - [ ] Chrome 56.0
-    - [ ] IE 11.0
+    - [x] Chrome 56.0
+    - [x] IE 11.0
     - [ ] Chrome 55.0
     - [ ] Firefox 51
     - [ ] Chrome 45.0
-    - [ ] Edge 14
+    - [x] Edge 14
     - [x] Firefox 52 
 - Mobile
     - [ ] Chrome 52.0
