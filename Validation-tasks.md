@@ -1,31 +1,50 @@
+### (X)HTML kehtivus
 
-- [ ] HTML (2)
-- [ ] CSS (2)
-- [ ] Separation (2)
-- [ ] WCAG (1)
-- [ ] Browser support (1)
-    - Desktop
-        - [ ] Chrome 56.0
-        - [ ] IE 11.0
-        - [ ] Chrome 55.0
-        - [ ] Firefox 51
-        - [ ] Chrome 45.0
-        - [ ] Edge 14
-        - [x] Firefox 52 
-    - Mobile
-        - [ ] Chrome 52.0
-        - [ ] Safari 9.0
-        - [ ] Android Browser 4.0
-        - [ ] Safari 601
-        - [ ] Chrome
-        - [x] Firefox 51
-- [ ] Window size support 
-    - [x] 1366x768
-    - [x] 1024x768
-    - [x] 1280x800
-    - [x] 768x1024
-    - [x] 1280x1024
-    - [x] 1920x1080
-    - [x] 1440x900
-    - [ ] 320x480 
-- [ ] Good practices (3)
+### CSS kehtivus
+
+### Kujundus, sisu ja loogika on eraldatud
+
+### WCAG 2.0 standard
+
+### Brauseri tugi
+
+- Desktop
+    - [ ] Chrome 56.0
+    - [ ] IE 11.0
+    - [ ] Chrome 55.0
+    - [ ] Firefox 51
+    - [ ] Chrome 45.0
+    - [ ] Edge 14
+    - [x] Firefox 52 
+- Mobile
+    - [ ] Chrome 52.0
+    - [ ] Safari 9.0
+    - [ ] Android Browser 4.0
+    - [ ] Safari 601
+    - [ ] Chrome
+    - [x] Firefox 51
+        
+### Aknasuuruste tugi 
+   - [x] 1366x768
+   - [x] 1024x768
+   - [x] 1280x800
+   - [x] 768x1024
+   - [x] 1280x1024
+   - [x] 1920x1080
+   - [x] 1440x900
+   - [ ] 320x480
+   
+### Heade praktikate järgimine
+   - [ ] Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
+   - [ ] Paroole ei tohi olla koodihoidlas
+   - [ ] SQL päringud on parametriseeritud
+   - [ ] XSS tõrje
+   - [ ] Rakendus ei teosta INSERT ega UPDATE päringuid (protseduuride kasutamine andmete muutmiseks)
+   - [ ] Rakendus ei teosta SELECT päringuid mittekonstantsetel tabelitel (vaadete kasutamine andmete pärimiseks) 
+   - [ ] POST, GET, PUT, HEAD jt. käskude korrektne kasutamine
+   - [ ] URI-de korrektne kasutamine
+   - [ ] Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita (käitumine võib erineda javascripti toe korral käitumisest)
+        Wtf no javascript in 2017?
+   - [ ] Suhtühikute kasutamine absoluutsete asemel
+   - [ ] Aknalaiusega arvestav CSS (veebilehe sisu ümber paigutamine veebilehitseja akna laiust arvestdes) 
+   - [ ] Koodi dokumenteerimine 
