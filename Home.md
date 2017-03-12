@@ -54,27 +54,37 @@
     
 ### Phase 2
  * 1.5 Leheosade hilisem laadimine
-    * Feed will load 50 posts at the time(refer to FEED_COUNT constant).
-    * Scrolling to the bottom of the page will trigger loading additional 50 posts.
-    * See `infinite-scroll` branch and issue #17.
+    * Instead of loading the entire feed at once, it is loaded [50](https://github.com/sim642/potatonet/blob/phase-2/src/main/java/ee/potatonet/data/PostService.java#L20) posts at the time.
+    * Scrolling to the bottom of the page will trigger loading of more posts via AJAX.
  * 1.6 Interaktiivne ehk rakendusesisene abiinfo
-    * Password requirements will be presented to the user when changing the password in the Settings view.
-    * Upon making the password input active, popover will be present with the requirements.
-    * See js/settings.js (add link here pointing to settings.js in release tagged commit)
+    * Focusing the password input in Settings view will show password requirements in a popover.
+    * No other input fields on the site require clarifying information.
+    * See [`settings.js`](https://github.com/sim642/potatonet/blob/phase-2/src/main/resources/static/js/settings.js).
  * 1.7 AJAX viited (bookmarks)
-    * Post location modal can be bookmarked and navigated to/from using the back/forward buttons.
+    * Clicking on a post's time in feed opens a modal window displaying its location (related to "2.5 Veebilehel sisu esitamine kaardil")
+    * While the modal window is open, the browser URL is changed to the post's. This can be bookmarked.
+    * The bookmarked page contains only that post and its location on a separate page as opposed to in a modal window on top of the feed. This is so for multiple reasons:
+       * The bookmarked post might not be in the feed when the bookmark is visited so showing the exact same page as when it was bookmarked possibly requires loading more of the feed (related to "1.5 Leheosade hilisem laadimine"). This, however, is infeasible when the feed contains many posts since the bookmarked one.
+       * Allows specific posts to be linked.
+    * Browser's back and forward buttons behave intuitively closing and reopening the modal window respectively.
  * 2.3 Autentimine (Google)
-    * Google account must be connected in the Settings view.
-    * Afterwards, Google account can be used to log in.
-    * See ee.potatonet.oauth.google package for implementation details.
+    * Existing users can link their user with a Google account in Settings view.
+    * This allows logging into the user using Google later.
+    * See [`ee.potatonet.oauth.google` package](https://github.com/sim642/potatonet/tree/phase-2/src/main/java/ee/potatonet/oauth/google) for Google authentication details.
  * 2.5 Veebilehel sisu esitamine kaardil
-    * Statistics page will show all the post locations aggregated by Google's Marker Clustering.
-    * Clicking on the post time in Feed or Profile view will open up a modal showing the location of the post(if location was available)
+    * Posting allows the user to share location using JS Geolocation API to be saved as the post's location.
+    * Statistics view shows all posts' locations aggregated into clusters on a Google Map.
+    * Clicking on a post's time in feed opens a modal window displaying its location (related to "1.7 AJAX viited (bookmarks)")
  * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
-    * Browser's local storage is used to store the posts which fail to send(i.e. lost internet connection).
-    * Stored posts will be sent in correct order when the internet connection has been restored.
+    * If the feed page is open but creating new posts does not work (e.g. lost internet connection), the posts will be stored in browser's Local Storage.
+    * A warning is displayed if there are such posts stored.
+    * Locally stored posts are posted in the correct order when again possible. Posting locally stored posts is attempted when:
+       * periodically when the page is open,
+       * the page is opened some other time,
+       * the user tries to make another post.
  * 2.8 Mitmekeelne kasutajaliides
-    * Translations' resource bundle can be found in the src/main/resources/i18n(add link) directory. 
-    * Locale information is stored in a cookie(link to cookielocaleresolver)
+    * Translations are stored in the [`messages` resource bundle](https://github.com/sim642/potatonet/tree/phase-2/src/main/resources/i18n).
+    * Logged in users can choose their preferred language in Settings view and is saved in the database.
+    * Language information is put into a [browser cookie](https://github.com/sim642/potatonet/blob/phase-2/src/main/java/ee/potatonet/PotatonetApplication.java#L107) after successful login.
  * Jooksvad nõuded
     * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
