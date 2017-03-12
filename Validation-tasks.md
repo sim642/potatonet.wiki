@@ -36,7 +36,9 @@ It's sole function is to make the data put to the view available for the static 
     - [ ] Safari 602
     - [ ] Chrome 44.0
     - [x] Firefox 51
-        
+       
+Ticked elements are ones which are manually tested. Rest were tested using http://browsershots.org/
+
 ### Aknasuuruste tugi 
    - [x] 1366x768
    - [x] 1024x768
@@ -45,7 +47,7 @@ It's sole function is to make the data put to the view available for the static 
    - [x] 1280x1024
    - [x] 1920x1080
    - [x] 1440x900
-   - [ ] 320x480
+   - [x] 320x480
    
 ### Heade praktikate järgimine
 #### Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
