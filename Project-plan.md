@@ -56,11 +56,11 @@ https://github.com/sim642/potatonet/issues
 - [x] 3.6 Projektiplaan (tähtajaline, 1. etapp) (6)
 
 ### Phase 2
-- [ ] 1.5 Leheosade hilisem laadimine (1)
+- [x] 1.5 Leheosade hilisem laadimine (1)
 - [x] 1.6 interaktiivne ehk rakendusesisene abiinfo (tooltip?) (1)
 - [x] 1.7 AJAX viited (bookmarks) (1)
 - [x] 2.3 Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (3)
-- [ ] 2.5 Veebilehel sisu esitamine kaardil (3)
+- [x] 2.5 Veebilehel sisu esitamine kaardil (3)
 - [X] 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3)
 
 ### Phase 3-7
