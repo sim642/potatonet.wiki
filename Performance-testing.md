@@ -70,7 +70,7 @@ single core, 1GB RAM, micro EC2 Amazon instance. Almost like a Raspberry Pi.
 Data points are set in a 300 second interval.
 
 [![Response Time Graph](./perf3.png)](./perf3.png)
-<sup>Clicking on the image will enlargen it</sup>
+<sup>Clicking on the image will enlarge it</sup>
 
 From inspecting the graph, we can see that the response time fluctuates from time to time.
 This is probably due to peculiarity of the computer that the server is running on as described in the previous section.
@@ -79,3 +79,12 @@ This is probably due to peculiarity of the computer that the server is running o
 In order to improve performance, we should lower the amount of posts initially loaded in user's profiles and feed.
 
 All in all, 20 concurrent users should not cause any noticeable performance problems to our server/webapp.
+
+#### Optimizations
+
+Following screenshot shows the stats of another *two hour* long test after changing 
+the amount of initial posts shown in feed and profiles to 15 instead of initial 50.
+
+[![Retest stats](./perf4.png)](./perf4.png)
+
+After the optimization the numbers seem to fall in the ~300 millisecond duration.
