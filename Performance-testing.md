@@ -1,14 +1,14 @@
 We used [Apache JMeter 3.1](http://jmeter.apache.org/) to generate and execute performance tests.
 
 ### Configuration
-Tests are executed using the [v2.0.0 tagged release](https://github.com/sim642/potatonet/tree/v2.0.0) on the live test environment(https://potatonet.ee).
+Tests are executed using the [v2.0.0 tagged release](https://github.com/sim642/potatonet/tree/v2.0.0) on the live test environment (https://potatonet.ee).
 
 Test plan configuration is shown on the following screenshot.
 
 [![Test plan configuration](./perf1.png)](./perf1.png)
  
 #### Thread Group
-Allows configuring the amount of threads(users) which will execute the tasks defined in it.
+Allows configuring the amount of threads (users) which will execute the tasks defined in it.
 
 #### HTTP Request Defaults
 Defines the web context address. Being set to `potatonet.ee` in current test scenario.
@@ -25,7 +25,7 @@ These elements will only be executed once in the beginning of a test for each th
 This guarantees that authentication will be done only once. 
 
 ##### Regular Expression Extractor
-This is necessary to obtain the CSRF(Cross-Site Request Forgery) token from the initial `/login` HTTP GET request's repsonse 
+This is necessary to obtain the CSRF (Cross-Site Request Forgery) token from the initial `/login` HTTP GET request's repsonse 
 in order to use the token for the authentication HTTP POST request to `/login`. Without the CSRF token, authentication would fail.
 
 Following regular expression is used on the HTTP GET `/login` request's response
