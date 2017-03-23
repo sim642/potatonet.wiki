@@ -2,6 +2,7 @@ We used [Apache JMeter 3.1](http://jmeter.apache.org/) to generate and execute p
 
 ### Configuration
 Tests are executed using the [v2.0.0 tagged release](https://github.com/sim642/potatonet/tree/v2.0.0) on the live test environment(https://potatonet.ee).
+
 Test plan configuration is shown on the following screenshot.
 
 ![Test plan configuration](./perf1.png)
