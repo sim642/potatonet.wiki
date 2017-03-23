@@ -34,7 +34,7 @@ Following regular expression is used on the HTTP GET `/login` request's response
 ```
 in order to extract the CSRF token value from it.
 
-It's value is passed to the HTTP POST `/login` request parameter along with the username and password.
+Its value is passed to the HTTP POST `/login` request parameter along with the username and password.
 
 #### Constant Throughput Timer
 This limits throughput to only allow up to 120 requests per minute. 
