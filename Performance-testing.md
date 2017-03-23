@@ -70,6 +70,7 @@ single core, 1GB RAM, micro EC2 Amazon instance. Almost like a Raspberry Pi.
 Data points are set in a 300 second interval.
 
 [![Response Time Graph](./perf3.png)](./perf3.png)
+<sup>Clicking on the image will enlargen it</sup>
 
 From inspecting the graph, we can see that the response time fluctuates from time to time.
 This is probably due to peculiarity of the computer that the server is running on as described in the previous section.
