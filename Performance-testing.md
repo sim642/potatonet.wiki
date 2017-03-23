@@ -61,7 +61,7 @@ Other profiles did not contain that many posts.
 Initial authentication requests were done only 20 times. 
 Due to small sample size, we can not make any conclusions of it.
 
-Average request time is 394 seconds whilst being under load which is acceptable when 
+Average request time is 394 milliseconds whilst being under load which is acceptable when 
 taking into account the fact that the application is running on a 
 single core, 1GB RAM, micro EC2 Amazon instance. Almost like a Raspberry Pi. 
 
