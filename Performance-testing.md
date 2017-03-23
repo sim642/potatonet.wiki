@@ -5,7 +5,7 @@ Tests are executed using the [v2.0.0 tagged release](https://github.com/sim642/p
 
 Test plan configuration is shown on the following screenshot.
 
-![Test plan configuration](./perf1.png)
+[![Test plan configuration](./perf1.png)](./perf1.png)
  
 #### Thread Group
 Allows configuring the amount of threads(users) which will execute the tasks defined in it.
@@ -50,7 +50,7 @@ kes teostavad iga 10 sekundi tagant mõne seisundit mittemuutva operatsiooni
 #### Summary Report
 After letting the test run for *two hours*, we gathered the following results:
 
-![Summary Report](./perf2.png)
+[![Summary Report](./perf2.png)](./perf2.png)
 
 ##### Analysis
 From the previous summary report, we can see that the average request time for `/` and `/users/1` is over 0.5 seconds with 514 and 554 milliseconds taken respectively.
@@ -69,7 +69,7 @@ single core, 1GB RAM, micro EC2 Amazon instance. Almost like a Raspberry Pi.
 
 Data points are set in a 300 second interval.
 
-![Response Time Graph](./perf3.png)
+[![Response Time Graph](./perf3.png)](./perf3.png)
 
 From inspecting the graph, we can see that the response time fluctuates from time to time.
 This is probably due to peculiarity of the computer that the server is running on as described in the previous section.
