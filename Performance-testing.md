@@ -82,7 +82,7 @@ All in all, 20 concurrent users should not cause any noticeable performance prob
 
 #### Optimizations
 
-Following screenshot shows the stats of another *two hour* long test after changing 
+Following screenshot shows the stats of another *two hour* long test after [changing](https://github.com/sim642/potatonet/commit/cd878cbc2a63fba836efc738f233afd34b199843) 
 the amount of initial posts shown in feed and profiles to 15 instead of initial 50.
 
 [![Retest stats](./perf4.png)](./perf4.png)
