@@ -2,7 +2,7 @@ We used Apache JMeter 3.1 to generate and execute performance tests.
 
 ### Configuration
 Test plan configuration is shown on the following screenshot.
-The following tests are executed on the v2.0.0 tagged commit(link here pls) on the live test environment(https://potatonet.ee).
+The following tests are executed on the [v2.0.0 tagged commit](https://github.com/sim642/potatonet/tree/v2.0.0) on the live test environment(https://potatonet.ee).
 
 ![Test plan configuration](./perf1.png)
  
