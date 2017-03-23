@@ -87,4 +87,4 @@ the amount of initial posts shown in feed and profiles to 15 instead of initial 
 
 [![Retest stats](./perf4.png)](./perf4.png)
 
-After the optimization the numbers seem to fall in the ~300 millisecond duration.
+After the optimization, all the requests take ~300 milliseconds. On average, the response time improved by ~100 milliseconds.
