@@ -11,6 +11,51 @@ Inlined JavaScript is used in user, post, settings, feed and statistics template
 It's sole function is to make the data put to the view available for the static JS script.  
 
 ### WCAG 2.0 standard
+[AChecker](http://achecker.ca/checker/index.php) false positives:
+1. On user profile page, e.g. `/users/1` (template `user.html`):
+    > Check 37: Header nesting - header following `h1` is incorrect.
+    >
+    > Line 128, Column 21: 
+    > ```html
+    > <h1>Veiko Kääp</h1>
+    > ```
+    
+    The header following `h1` is `h4` inside the post location map's modal window:
+    ```html
+    <h4 class="modal-title">Post location</h4>
+    ```
+    The `h4` is in a completely different place in the document (`h1` in the beginning, `h4` at the end) and also not visible by default, only when a post's location is viewed (which hides the rest of the page). For these reasons the headings do not actually belong together and thus one shouldn't be the subheading of another as the validator requires.
+
+2. On settings page, i.e. `/settings` (template `settings.html`):
+    > Check 204: `input` element, `type` of "radio", has no text in `label`.
+    > Check 188: Label text is empty.
+    >
+    > Line 170, Column 37:
+    > ```html
+    > <input id="EN" value="EN" type="radio" name="language" checked="checked">
+    > ```
+    > Line 173, Column 37:
+    > ```html
+    > <input id="EE" value="EE" type="radio" name="language">
+    > ```
+    
+    The actual surrounding code is:
+    ```html
+    <label class="btn btn-default active">
+       <input id="EN" value="EN" type="radio" name="language" checked="checked">
+       <span>English</span>
+    </label>
+    <label class="btn btn-default">
+       <input id="EE" value="EE" type="radio" name="language">
+       <span>Eesti</span>
+    </label>
+    ```
+    
+    Check 204 help text allows as one option:
+    > 7. The input element is contained by a label element.
+    > 8. Check if the label contains text.
+    
+    Thus the actual code is valid but the validator fails to see the surrounding `label` and the text within it. 
 
 ### Brauseri tugi
 
