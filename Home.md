@@ -6,6 +6,8 @@
 
 [Phase 2](https://github.com/sim642/potatonet/wiki#phase-2)
 
+[Phase 3](https://github.com/sim642/potatonet/wiki#phase-3)
+
 ## Implemented techniques
 
 ### Phase 1
@@ -89,7 +91,7 @@
  * Jooksvad nõuded
     * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
     
-### Phase 2
+### Phase 3
  * 1.1 Andmete salvestamine andmebaasi
     * Requirement fulfilled by implementing post likes.
     * See the `toggleLike()` method in `ee.potatonet.data.repository.PostService` class.
