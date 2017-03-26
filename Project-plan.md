@@ -39,7 +39,7 @@ All tasks for a specific release are divided in the issue tracker:
 https://github.com/sim642/potatonet/issues
 
 ### Phase 1
-- [ ] 1.1 Andmete salvestamine andmebaasi (1)
+- [x] 1.1 Andmete salvestamine andmebaasi (1)
 - [x] 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1)
 - [x] 1.3 Agregeeritud andmete esitamine (1)
 - [x] 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1) 
@@ -64,11 +64,11 @@ https://github.com/sim642/potatonet/issues
 - [X] 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3)
 
 ### Phase 3-7
-- [ ] 2.2 Pangalingi kasutamine (3)
+- [x] 2.2 Pangalingi kasutamine (3)
 - [x] 2.8 Mitmekeelne kasutajaliides (3)
 - [ ] 3.2 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp) (6) 
 - [ ] 3.3 Automaattestid (tähtajaline, 6. etapp) (6)  
-- [ ] 3.4 Jõudlustestid (tähtajaline, 6. etapp) (6)
+- [x] 3.4 Jõudlustestid (tähtajaline, 6. etapp) (6)
 - [ ] 2 Funktsionaalsus (5)
 
  
