@@ -88,3 +88,14 @@
     * Language information is put into a [browser cookie](https://github.com/sim642/potatonet/blob/phase-2/src/main/java/ee/potatonet/PotatonetApplication.java#L107) after successful login.
  * Jooksvad nõuded
     * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
+    
+### Phase 2
+ * 1.1 Andmete salvestamine andmebaasi
+    * Requirement fulfilled by implementing post likes.
+    * See the `toggleLike()` method in `ee.potatonet.data.repository.PostService` class.
+    * Previous method will call the `TOGGLE_LIKE` procedure which is defined in the `data.sql` script. // todo add release tagged commit's links
+ * 2.2 Pangalingi kasutamine
+    * Separate server for the bank link service is started of port 3480 providing an interface to emulate bank payment services.
+    * See the [`ee.potatonet.banklink`](addlinkpls) package for implementation details.
+ * 3.4 Jõudlustestid
+    * See the [performance testing wiki page](https://github.com/sim642/potatonet/wiki/Performance-testing).
