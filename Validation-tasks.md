@@ -2,13 +2,7 @@
 Verified (X)HTML validity for every single navigable page using the [browser plugin for Firefox](https://addons.mozilla.org/nn-no/firefox/addon/html-validator/).
 
 ### CSS kehtivus
-
-Bootstrap developers have explicitly stated that they use some non-standardized [browser hacks](http://browserhacks.com/) to guarantee better support for a wider range of browsers.
-
-We feel that it is not necessary to disable these compatibility hacks in order to compensate for CSS validation which in reality does not give us better browser support.
- 
-Additional information:
-http://getbootstrap.com/getting-started/#support-validators
+A fork of Bootstrap 3.3.7 was created where all CSS validation errors were fixed: https://github.com/sim642/bootstrap/tree/v3.3.7-valid. Changes were made in Less source files, compiled to CSS, minified and imported back into our project.
 
 ### Kujundus, sisu ja loogika on eraldatud
 All CSS style elements are in separate files(see /src/main/resources/static/css/). No inline CSS is present in HTML templates.
