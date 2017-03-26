@@ -93,11 +93,18 @@
     
 ### Phase 3
  * 1.1 Andmete salvestamine andmebaasi
-    * Requirement fulfilled by implementing post likes.
-    * See the `toggleLike()` method in `ee.potatonet.data.repository.PostService` class.
-    * Previous method will call the `TOGGLE_LIKE` procedure which is defined in the `data.sql` script. // todo add release tagged commit's links
+    * Requirement fulfilled by implementing liking posts.
+    * See [`ee.potatonet.data.repository.PostRepository` `@Query` annotated SQL query](https://github.com/sim642/potatonet/blob/phase-3/src/main/java/ee/potatonet/data/repository/PostRepository.java#L27).
+    * The previous method will call the [`TOGGLE_LIKE` procedure in `data.sql`](https://github.com/sim642/potatonet/blob/phase-3/src/main/resources/data.sql#L35-L45).
+    * The actual `INSERT` statement is used in [`ADD_LIKE` helper procedure in `data.sql`](https://github.com/sim642/potatonet/blob/phase-3/src/main/resources/data.sql#L29).
  * 2.2 Pangalingi kasutamine
-    * Separate server for the bank link service is started on port 3480 providing an interface to emulate bank payment services.
-    * See the [`ee.potatonet.banklink`](addlinkpls) package for implementation details.
+    * Donations can be sent via banklink.
+    * [Pangalink.net](https://github.com/sim642/Pangalink.net) test service is also hosted on the server at [potatonet.ee:3480](https://potatonet.ee:3480/) for easy testing.
+    * Banklinks can be configured in two ways:
+       1. Manually by specifying all required details in a configuration file, like [`application-devbank.properties`](https://github.com/sim642/potatonet/blob/phase-3/src/main/resources/application-devbank.properties#L1-L16).
+       2. Automatically by specifying Pangalink.net test service URL and API key in a configuration file, like [`application-prodbank.properties`](https://github.com/sim642/potatonet/blob/phase-3/src/main/resources/application-prodbank.properties#L1-L2).
+    * See [`ee.potatonet.banklink` package](https://github.com/sim642/potatonet/tree/phase-3/src/main/java/ee/potatonet/banklink) for banklink details.
  * 3.4 Jõudlustestid
-    * See the [performance testing wiki page](https://github.com/sim642/potatonet/wiki/Performance-testing).
+    * See [performance testing](https://github.com/sim642/potatonet/wiki/Performance-testing).
+ * Jooksvad nõuded
+    * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
