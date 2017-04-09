@@ -1,5 +1,5 @@
 ### Performance statistics prior to optimizing
-#### Apache JMeter test
+#### Apache JMeter
 We ran the same performance test as described in the [performance testing wiki page](https://github.com/sim642/potatonet/wiki/Performance-testing).
 
 [![JMeter test results](./optimize-images/jmeter.png)](./optimize-images/jmeter.png)
@@ -42,3 +42,24 @@ The improve performance we took the following steps:
 
 ### Results
 
+Here is the aftermath of the previously mentioned optimizations.
+ 
+#### Google PageSpeed
+
+[![Google Pagespeed](./optimize-images/googleaftermath.png)](./optimize-images/googleaftermath.png)
+
+We decided that we will not do anything the *Eliminate render-blocking JavaScript and CSS in above-the-fold content* suggestion.
+The reason for this is that we'd prefer that the page's layout is set in the beginning of the page loading. 
+
+We load the Bootstrap's CSS in the master template's(link github pls) head element. 
+If this CSS would be loaded after the content has loaded, the layout would suddenly change. Thus, to avoid this, we decided to ignore this suggestion.
+All in all, ignoring this suggestion does not have a significant performance effect as well.
+
+The Desktop tab in the previous Google PageSpeed screenshot will also display *Optimize images* suggestion, referring to the Google login button image.
+However, in this case, it is indeed a false-positive as the compressed image is already 3.91 KB after the [optimizing commit](https://github.com/sim642/potatonet/commit/93c9dc32ace5981a2e70dac60bb2c28cab111c25).
+It is not possible to noticeably reduce the size of the previously mentioned image.
+
+#### Apache JMeter
+
+
+#### Information from browser's developer tools
