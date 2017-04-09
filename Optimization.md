@@ -10,7 +10,7 @@ These results will give us a comparison base when page loading speed and page si
 
 #### Information from browser's developer tools
 ##### Full refresh
-Following two screenshots were fetched whilst doing a full page reload(Ctrl-F5). 
+Following two screenshots were fetched whilst doing a full page reload(Ctrl-F5) on the Feed view. 
 That means that nothing was fetched from cache. 
 [![Full Reload 1](./optimize-images/ctrlf51.png)](./optimize-images/ctrlf51.png)
 
@@ -18,7 +18,7 @@ That means that nothing was fetched from cache.
 <sup>Clicking on the images will enlarge the image</sup>
 
 ##### Normal refresh
-Following two screenshots are from a normal page reload(F5). Some of the resources are fetched from cache(HTTP 304).
+Following two screenshots are from a normal page reload(F5) on the Feed view. Some of the resources are fetched from cache (HTTP 304).
 [![Normal Refresh 1](./optimize-images/f51.png)](./optimize-images/f51.png)
 
 [![Normal Refresh 2](./optimize-images/f52.png)](./optimize-images/f52.png)
@@ -62,6 +62,8 @@ It is not possible to noticeably reduce the size of the previously mentioned ima
 
 #### Apache JMeter
 
+After letting the same performance test run for two hours, we gathered the following results:
+
 [![JMeter After Results](./optimize-images/perfjmeterafter.png)](./optimize-images/perfjmeterafter.png)
 <sup>Clicking on the image will enlarge the image</sup>
 
@@ -69,3 +71,14 @@ From the previous screenshot, we can see that the average received content size 
 Due to that, average response time has improved by ~50 milliseconds.
 
 #### Information from browser's developer tools
+Using the browser's dev tools, we did some stuff....
+
+[![Full Reload 1](./optimize-images/ctrlf5after1.png)](./optimize-images/ctrlf5after1.png)
+
+[![Full Reload 2](./optimize-images/ctrlf5after2.png)](./optimize-images/ctrlf5after2.png)
+<sup>Clicking on the images will enlarge the image</sup>
+
+[![Normal Refresh 1](./optimize-images/f5after1.png)](./optimize-images/f5after1.png)
+
+[![Normal Refresh 2](./optimize-images/f5after2.png)](./optimize-images/f5after2.png)
+<sup>Clicking on the images will enlarge the image</sup>
