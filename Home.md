@@ -8,6 +8,8 @@
 
 [Phase 3](https://github.com/sim642/potatonet/wiki#phase-3)
 
+[Phase 4](https://github.com/sim642/potatonet/wiki#phase-4)
+
 ## Implemented techniques
 
 ### Phase 1
@@ -108,3 +110,10 @@
     * See [performance testing](https://github.com/sim642/potatonet/wiki/Performance-testing).
  * Jooksvad nõuded
     * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
+    
+### Phase 4
+ * 3.2 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
+    * See [optimization](https://github.com/sim642/potatonet/wiki/Optimization) wiki page for report.
+ * 3.3 Automaattestid
+    * [Cucumber](https://cucumber.io/) testing framework was used to write behavioural tests for the web application.
+    * Veiko will describe more in-depth what's going on here. kthx
