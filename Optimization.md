@@ -36,7 +36,7 @@ listed in the *Consider fixing* category instead.
 ### Optimizing
 The improve performance we took the following steps:
 - Enabled [compressing HTTP responses](https://github.com/sim642/potatonet/commit/25001957f9a6c628ca1f3997966476b9469b9151).
-- Compressed the Google login button image with [Zopfli](https://github.com/google/zopfli). Rest of the images were already compressed with Zopfli.
+- [Compressed the Google login button image](https://github.com/sim642/potatonet/commit/93c9dc32ace5981a2e70dac60bb2c28cab111c25) with [Zopfli](https://github.com/google/zopfli). Rest of the images were already compressed with Zopfli.
 - [Minify static resource files](https://github.com/sim642/potatonet/commit/ec05b5e2af14ed76c90fce85786c3c35d0368e1a) upon build.
 - Bought a really large cluster in AWS <sub><sup><sub>Just kidding, we're just poor students with no moni :(</sub></sup></sub>
 
