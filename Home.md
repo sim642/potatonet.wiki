@@ -113,10 +113,10 @@
     
 ### Phase 4
  * 3.2 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
-    * See [optimization](https://github.com/sim642/potatonet/wiki/Optimization) wiki page for report.
+    * See [optimization](https://github.com/sim642/potatonet/wiki/Optimization).
  * 3.3 Automaattestid
     * [Cucumber](https://cucumber.io/) testing framework was used to write behavioural tests for the web application.
-    * [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver/) was used as the underlying client for navigating in the application and checking the results
-    * The main test logic is in src/test/resources/features - each file describes a feature in a readable form and these steps are ran by using the classes is src/test/java/ee/potatonet/cucumber
+    * [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver/) was used as the underlying client for navigating in the application and checking the results.
+    * The main test logic is in [`features` test resources](https://github.com/sim642/potatonet/tree/phase-4/src/test/resources/features) - each file describes a feature in human-readable form and these steps are ran using the classes in [`ee.potatonet.cucumber` package](https://github.com/sim642/potatonet/tree/phase-4/src/test/java/ee/potatonet/cucumber).
     * The tests cover all the basic functionality: login, logout, redirect, changing settings, posting, liking, commenting, adding and removing friends, etc.
-    * Donation and Statistics functionality isn't tested
+    * Donation and statistics functionality isn't tested.
