@@ -49,7 +49,7 @@ Here is the aftermath of the previously mentioned optimizations. These result te
 
 [![Google Pagespeed](./optimize-images/googleaftermath.png)](./optimize-images/googleaftermath.png)
 
-We decided that we will not do anything the *Eliminate render-blocking JavaScript and CSS in above-the-fold content* suggestion.
+We decided that we will not do anything for the *Eliminate render-blocking JavaScript and CSS in above-the-fold content* suggestion.
 The reason for this is that we'd prefer that the page's layout is set in the beginning of the page loading. 
 
 We load the Bootstrap's CSS in the master template's(link github pls) head element. 
