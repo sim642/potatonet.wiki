@@ -58,7 +58,7 @@ All in all, ignoring this suggestion does not have a significant performance eff
 
 The Desktop tab in the previous Google PageSpeed screenshot will also display *Optimize images* suggestion, referring to the Google login button image.
 However, in this case, it is indeed a false-positive as the compressed image is already 3.91 KB after the [optimizing commit](https://github.com/sim642/potatonet/commit/93c9dc32ace5981a2e70dac60bb2c28cab111c25).
-It is not possible to noticeably reduce the size of the previously mentioned image.
+It is not possible to noticeably reduce the size of the previously mentioned image without losing in quality.
 
 #### Apache JMeter
 
