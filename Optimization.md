@@ -11,9 +11,9 @@ These results will give us a comparison base when page loading speed and page si
 ##### Full refresh
 Following two screenshots were fetched whilst doing a full page reload(Ctrl-F5). 
 That means that nothing was fetched from cache. 
-[![Full Reload 1](./optimize-images/ctrlf51.png)](./optimize-images/ctrf51.png)
+[![Full Reload 1](./optimize-images/ctrlf51.png)](./optimize-images/ctrlf51.png)
 
-[![Full Reload 2](./optimize-images/ctrlf52.png)](./optimize-images/ctrf52.png)
+[![Full Reload 2](./optimize-images/ctrlf52.png)](./optimize-images/ctrlf52.png)
 <sup>Clicking on the images will enlarge the image</sup>
 
 ##### Normal refresh
