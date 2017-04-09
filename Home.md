@@ -120,3 +120,4 @@
     * The main test logic is in [`features` test resources](https://github.com/sim642/potatonet/tree/phase-4/src/test/resources/features) - each file describes a feature in human-readable form and these steps are ran using the classes in [`ee.potatonet.cucumber` package](https://github.com/sim642/potatonet/tree/phase-4/src/test/java/ee/potatonet/cucumber).
     * The tests cover all the basic functionality: login, logout, redirect, changing settings, posting, liking, commenting, adding and removing friends, etc.
     * Donation and statistics functionality isn't tested.
+    * Tests can be run by executing `mvn test` in the project's root directory.
