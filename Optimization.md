@@ -1,6 +1,7 @@
 ### Performance statistics prior to optimizing
 #### Apache JMeter
-We ran the same performance test as described in the [performance testing wiki page](https://github.com/sim642/potatonet/wiki/Performance-testing).
+We ran the same performance test as described in the [performance testing wiki page](https://github.com/sim642/potatonet/wiki/Performance-testing)
+on the [feature-complete commit](https://github.com/sim642/potatonet/commit/cf645163f990b0912bcbc68a280f1b300f487c87).
 
 [![JMeter test results](./optimize-images/jmeter.png)](./optimize-images/jmeter.png)
 <sup>Clicking on the image will enlarge it</sup>
@@ -42,7 +43,7 @@ The improve performance we took the following steps:
 
 ### Results
 
-Here is the aftermath of the previously mentioned optimizations.
+Here is the aftermath of the previously mentioned optimizations. These result tests were done on [this commit](https://github.com/sim642/potatonet/commit/ec05b5e2af14ed76c90fce85786c3c35d0368e1a).
  
 #### Google PageSpeed
 
