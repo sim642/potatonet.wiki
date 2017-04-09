@@ -71,13 +71,16 @@ From the previous screenshot, we can see that the average received content size 
 Due to that, average response time has improved by ~50 milliseconds.
 
 #### Information from browser's developer tools
-Using the browser's dev tools, we did some stuff....
+Following two images are taken from a full reload (Ctrl-F5). 
+Due to smaller content size the performance has improved a little bit.
 
 [![Full Reload 1](./optimize-images/ctrlf5after1.png)](./optimize-images/ctrlf5after1.png)
 
 [![Full Reload 2](./optimize-images/ctrlf5after2.png)](./optimize-images/ctrlf5after2.png)
 <sup>Clicking on the images will enlarge the image</sup>
 
+Normal reload times remain roughly the same, since the elements are loaded from cache. 
+Due to that, there is no noticeable difference.
 [![Normal Refresh 1](./optimize-images/f5after1.png)](./optimize-images/f5after1.png)
 
 [![Normal Refresh 2](./optimize-images/f5after2.png)](./optimize-images/f5after2.png)
