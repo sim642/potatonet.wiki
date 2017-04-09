@@ -52,7 +52,7 @@ Here is the aftermath of the previously mentioned optimizations. These result te
 We decided that we will not do anything for the *Eliminate render-blocking JavaScript and CSS in above-the-fold content* suggestion.
 The reason for this is that we'd prefer that the page's layout is set in the beginning of the page loading. 
 
-We load the Bootstrap's CSS in the master template's(link github pls) head element. 
+We load the Bootstrap's CSS in the [`master` template's `<head>` element](https://github.com/sim642/potatonet/blob/phase-4/src/main/resources/templates/master.html#L15-L18). 
 If this CSS would be loaded after the content has loaded, the layout would suddenly change. Thus, to avoid this, we decided to ignore this suggestion.
 All in all, ignoring this suggestion does not have a significant performance effect as well.
 
