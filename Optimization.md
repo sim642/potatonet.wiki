@@ -62,5 +62,10 @@ It is not possible to noticeably reduce the size of the previously mentioned ima
 
 #### Apache JMeter
 
+[![JMeter After Results](./optimize-images/perfjmeterafter.png)](./optimize-images/perfjmeterafter.png)
+<sup>Clicking on the image will enlarge the image</sup>
+
+From the previous screenshot, we can see that the average received content size is now roughly 8 times lower than it was prior to the optimization.
+Due to that, average response time has improved by ~50 milliseconds.
 
 #### Information from browser's developer tools
