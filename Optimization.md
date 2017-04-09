@@ -12,6 +12,7 @@ These results will give us a comparison base when page loading speed and page si
 ##### Full refresh
 Following two screenshots were fetched whilst doing a full page reload(Ctrl-F5) on the Feed view. 
 That means that nothing was fetched from cache. 
+
 [![Full Reload 1](./optimize-images/ctrlf51.png)](./optimize-images/ctrlf51.png)
 
 [![Full Reload 2](./optimize-images/ctrlf52.png)](./optimize-images/ctrlf52.png)
@@ -19,6 +20,7 @@ That means that nothing was fetched from cache.
 
 ##### Normal refresh
 Following two screenshots are from a normal page reload(F5) on the Feed view. Some of the resources are fetched from cache (HTTP 304).
+
 [![Normal Refresh 1](./optimize-images/f51.png)](./optimize-images/f51.png)
 
 [![Normal Refresh 2](./optimize-images/f52.png)](./optimize-images/f52.png)
@@ -81,6 +83,7 @@ Due to smaller content size the performance has improved a little bit.
 
 Normal reload times remain roughly the same, since the elements are loaded from cache. 
 Due to that, there is no noticeable difference.
+
 [![Normal Refresh 1](./optimize-images/f5after1.png)](./optimize-images/f5after1.png)
 
 [![Normal Refresh 2](./optimize-images/f5after2.png)](./optimize-images/f5after2.png)
