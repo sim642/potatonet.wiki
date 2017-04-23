@@ -10,6 +10,8 @@
 
 [Phase 4](https://github.com/sim642/potatonet/wiki#phase-4)
 
+[Phase 5](https://github.com/sim642/potatonet/wiki#phase-5)
+
 ## Implemented techniques
 
 ### Phase 1
@@ -121,3 +123,10 @@
     * The tests cover all the basic functionality: login, logout, redirect, changing settings, posting, liking, commenting, adding and removing friends, etc.
     * Donation and statistics functionality isn't tested.
     * Tests can be run by executing `mvn test` in the project's root directory.
+
+### Phase 5
+ * Funktsionaalsus
+    * All planned functionality has been added.
+ * Jooksvad nõuded
+    * [Sitemap](https://potatonet.ee/sitemap) has been added for alternative navigation (WCAG 2.0 AA).
+    * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
