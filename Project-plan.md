@@ -66,10 +66,10 @@ https://github.com/sim642/potatonet/issues
 ### Phase 3-7
 - [x] 2.2 Pangalingi kasutamine (3)
 - [x] 2.8 Mitmekeelne kasutajaliides (3)
-- [ ] 3.2 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp) (6) 
-- [ ] 3.3 Automaattestid (tähtajaline, 6. etapp) (6)  
+- [x] 3.2 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp) (6) 
+- [x] 3.3 Automaattestid (tähtajaline, 6. etapp) (6)  
 - [x] 3.4 Jõudlustestid (tähtajaline, 6. etapp) (6)
-- [ ] 2 Funktsionaalsus (5)
+- [x] 2 Funktsionaalsus (5)
 
  
 ```

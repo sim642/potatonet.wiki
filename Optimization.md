@@ -1,7 +1,7 @@
 ### Performance statistics prior to optimizing
 #### Apache JMeter
 We ran the same performance test as described in the [performance testing wiki page](https://github.com/sim642/potatonet/wiki/Performance-testing)
-on the [feature-complete commit](https://github.com/sim642/potatonet/commit/cf645163f990b0912bcbc68a280f1b300f487c87).
+on the [feature-complete commit](https://github.com/sim642/potatonet/commit/cf645163f990b0912bcbc68a280f1b300f487c87) for two hours.
 
 [![JMeter test results](./optimize-images/jmeter.png)](./optimize-images/jmeter.png)
 <sup>Clicking on the image will enlarge it</sup>
@@ -10,15 +10,17 @@ These results will give us a comparison base when page loading speed and page si
 
 #### Information from browser's developer tools
 ##### Full refresh
-Following two screenshots were fetched whilst doing a full page reload(Ctrl-F5). 
+Following two screenshots were fetched whilst doing a full page reload(Ctrl-F5) on the Feed view. 
 That means that nothing was fetched from cache. 
+
 [![Full Reload 1](./optimize-images/ctrlf51.png)](./optimize-images/ctrlf51.png)
 
 [![Full Reload 2](./optimize-images/ctrlf52.png)](./optimize-images/ctrlf52.png)
 <sup>Clicking on the images will enlarge the image</sup>
 
 ##### Normal refresh
-Following two screenshots are from a normal page reload(F5). Some of the resources are fetched from cache(HTTP 304).
+Following two screenshots are from a normal page reload(F5) on the Feed view. Some of the resources are fetched from cache (HTTP 304).
+
 [![Normal Refresh 1](./optimize-images/f51.png)](./optimize-images/f51.png)
 
 [![Normal Refresh 2](./optimize-images/f52.png)](./optimize-images/f52.png)
@@ -52,7 +54,7 @@ Here is the aftermath of the previously mentioned optimizations. These result te
 We decided that we will not do anything for the *Eliminate render-blocking JavaScript and CSS in above-the-fold content* suggestion.
 The reason for this is that we'd prefer that the page's layout is set in the beginning of the page loading. 
 
-We load the Bootstrap's CSS in the [`master` template's `<head>` element](https://github.com/sim642/potatonet/blob/phase-4/src/main/resources/templates/master.html#L15-L18). 
+We load the Bootstrap's CSS in the [`master` template's `<head>` element](https://github.com/sim642/potatonet/blob/phase-4/src/main/resources/templates/master.html#L15-L18).
 If this CSS would be loaded after the content has loaded, the layout would suddenly change. Thus, to avoid this, we decided to ignore this suggestion.
 All in all, ignoring this suggestion does not have a significant performance effect as well.
 
@@ -62,6 +64,8 @@ It is not possible to noticeably reduce the size of the previously mentioned ima
 
 #### Apache JMeter
 
+After letting the same performance test run for two hours, we gathered the following results:
+
 [![JMeter After Results](./optimize-images/perfjmeterafter.png)](./optimize-images/perfjmeterafter.png)
 <sup>Clicking on the image will enlarge the image</sup>
 
@@ -69,3 +73,18 @@ From the previous screenshot, we can see that the average received content size 
 Due to that, average response time has improved by ~50 milliseconds.
 
 #### Information from browser's developer tools
+Following two images are taken from a full reload (Ctrl-F5). 
+Due to smaller content size the performance has improved a little bit.
+
+[![Full Reload 1](./optimize-images/ctrlf5after1.png)](./optimize-images/ctrlf5after1.png)
+
+[![Full Reload 2](./optimize-images/ctrlf5after2.png)](./optimize-images/ctrlf5after2.png)
+<sup>Clicking on the images will enlarge the image</sup>
+
+Normal reload times remain roughly the same, since the elements are loaded from cache. 
+Due to that, there is no noticeable difference.
+
+[![Normal Refresh 1](./optimize-images/f5after1.png)](./optimize-images/f5after1.png)
+
+[![Normal Refresh 2](./optimize-images/f5after2.png)](./optimize-images/f5after2.png)
+<sup>Clicking on the images will enlarge the image</sup>
