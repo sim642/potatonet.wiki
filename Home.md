@@ -12,6 +12,8 @@
 
 [Phase 5](https://github.com/sim642/potatonet/wiki#phase-5)
 
+[Phase 6](https://github.com/sim642/potatonet/wiki#phase-6)
+
 ## Implemented techniques
 
 ### Phase 1
@@ -129,4 +131,8 @@
     * All planned functionality has been added.
  * Jooksvad nõuded
     * [Sitemap](https://potatonet.ee/sitemap) has been added for alternative navigation (WCAG 2.0 AA).
+    * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
+
+### Phase 6
+ * Jooksvad nõuded
     * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
