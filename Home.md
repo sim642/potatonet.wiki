@@ -1,18 +1,10 @@
 # potatonet Wiki
-
-[Project plan](https://github.com/sim642/potatonet/wiki/Project-plan)
-
-[Phase 1](https://github.com/sim642/potatonet/wiki#phase-1)
-
-[Phase 2](https://github.com/sim642/potatonet/wiki#phase-2)
-
-[Phase 3](https://github.com/sim642/potatonet/wiki#phase-3)
-
-[Phase 4](https://github.com/sim642/potatonet/wiki#phase-4)
-
-[Phase 5](https://github.com/sim642/potatonet/wiki#phase-5)
-
-[Phase 6](https://github.com/sim642/potatonet/wiki#phase-6)
+* [Phase 1](https://github.com/sim642/potatonet/wiki#phase-1)
+* [Phase 2](https://github.com/sim642/potatonet/wiki#phase-2)
+* [Phase 3](https://github.com/sim642/potatonet/wiki#phase-3)
+* [Phase 4](https://github.com/sim642/potatonet/wiki#phase-4)
+* [Phase 5](https://github.com/sim642/potatonet/wiki#phase-5)
+* [Phase 6](https://github.com/sim642/potatonet/wiki#phase-6)
 
 ## Implemented techniques
 
