@@ -5,6 +5,7 @@
 * [Phase 4](https://github.com/sim642/potatonet/wiki#phase-4)
 * [Phase 5](https://github.com/sim642/potatonet/wiki#phase-5)
 * [Phase 6](https://github.com/sim642/potatonet/wiki#phase-6)
+* [Phase 7](https://github.com/sim642/potatonet/wiki#phase-7)
 
 ## Implemented techniques
 
@@ -126,5 +127,9 @@
     * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
 
 ### Phase 6
+ * Jooksvad nõuded
+    * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
+
+### Phase 7
  * Jooksvad nõuded
     * See [validation tasks](https://github.com/sim642/potatonet/wiki/Validation-tasks).
